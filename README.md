@@ -18,6 +18,9 @@ RS256 JWT + JWKS · seat-safe booking with Postgres row locks · QR check-in · 
 Flask REST API (9 blueprints) · JWT access + refresh tokens · React PWA · deployed on Vercel, Render and Neon
 → [Live app](https://fitnessapp-five-eta.vercel.app) · [Case study](https://ashwin-p.vercel.app/projects/fitos)
 
+**[DevShorts](https://github.com/ashwinramesh972/devshorts)**: a pipeline that turns a JSON script into a narrated, animated coding video.
+Python stages + a Remotion (React) renderer driven by one shared timeline · TTS with a pause planner · sound effects generated in code · Flask + React dashboard
+
 ---
 
 ### 🧰 Stack
